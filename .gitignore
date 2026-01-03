@@ -1,0 +1,18 @@
+# Dependencias gigantes
+node_modules/
+dist/
+
+# Variables de entorno (Secretos)
+.env
+auth-service/.env
+edge-proxy/.env
+
+# Ejecutables de Go
+edge-proxy/sentinel-proxy.exe
+edge-proxy/sentinel-proxy
+edge-proxy/main.exe
+
+# Archivos de sistema/IDE
+.DS_Store
+.vscode/
+.idea/
